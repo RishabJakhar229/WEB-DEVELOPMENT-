@@ -68,15 +68,16 @@
 @layer base {
     html {
         scroll-behavior: smooth;
+        scroll-padding-top: 80px;
     }
 
 
     body {
-        -webkit-font-smoothing: antialiased;
-        -moz-osx-font-smoothing: grayscale;
+        /* -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale; */
         background-color: var(--surface);
         color: var(--text-1);
-        transition: background-color 0.25s ease, color 0.25s ease;
+        /* transition: background-color 0.25s ease, color 0.25s ease; */
     }
 
 
@@ -91,7 +92,7 @@
 }
 
 
-::-webkit-scrollbar {
+/* ::-webkit-scrollbar {
     width: 5px;
     height: 5px;
 }
@@ -112,13 +113,13 @@
 * {
     scrollbar-width: thin;
     scrollbar-color: #333 transparent;
-}
+} */
 
 
 @keyframes fadeInUp {
     from {
         opacity: 0;
-        transform: translateY(22px);
+        transform: translateY(30px);
     }
 
     to {
