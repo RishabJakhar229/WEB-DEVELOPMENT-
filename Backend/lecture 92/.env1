@@ -1,0 +1,5 @@
+
+DB_USERNAME=db
+DB_PASSWORD=pass
+PROD_DB=prod_db
+NODE_ENV=production
